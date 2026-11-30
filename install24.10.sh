@@ -12,9 +12,9 @@ opkg update
 opkg install luci-i18n-firewall-zh-cn luci-i18n-package-manager-zh-cn luci-i18n-base-zh-cn
 opkg install block-mount kmod-lib-crc16 kmod-fs-ext4 kmod-scsi-core kmod-usb-storage
 
-wget -P /tmp "https://app.ifxxku.dpdns.org/ZhongGitHub/https://github.com/jerrykuku/luci-theme-argon/releases/download/v3.1.4/luci-app-argon-config_3.1.4_all.ipk"
-wget -P /tmp "https://app.ifxxku.dpdns.org/ZhongGitHub/https://github.com/jerrykuku/luci-theme-argon/releases/download/v3.1.4/luci-i18n-argon-config-zh-cn_v3.1.4_all.ipk"
-wget -P /tmp "https://app.ifxxku.dpdns.org/ZhongGitHub/https://github.com/jerrykuku/luci-theme-argon/releases/download/v3.1.4/luci-theme-argon_3.1.4_all.ipk"
+wget -P /tmp "https://app.ifxxku.dpdns.org/ZhongGitHub/https://github.com/jerrykuku/luci-theme-argon/releases/download/v3.2.0/luci-app-argon-config_3.2.0_all.ipk"
+wget -P /tmp "https://app.ifxxku.dpdns.org/ZhongGitHub/https://github.com/jerrykuku/luci-theme-argon/releases/download/v3.2.0/luci-i18n-argon-config-zh-cn_v3.2.0_all.ipk"
+wget -P /tmp "https://app.ifxxku.dpdns.org/ZhongGitHub/https://github.com/jerrykuku/luci-theme-argon/releases/download/v3.2.0/luci-theme-argon_3.2.0_all.ipk"
 
 opkg install /tmp/luci*argon*.ipk
 
